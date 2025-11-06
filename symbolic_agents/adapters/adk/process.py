@@ -1,0 +1,1 @@
+""" ADK does not have concept of state """

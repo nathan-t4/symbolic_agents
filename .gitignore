@@ -1,0 +1,11 @@
+*.egg-info
+*.venv
+*.pytest_cache
+*.deepeval
+*.env
+uv.lock
+NOTES.md
+**/__pycache__/**
+**/__pycache__
+**.pyc
+symbolic_agents/main.py
